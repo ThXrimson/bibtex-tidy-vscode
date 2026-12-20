@@ -18,15 +18,22 @@
 
 ## Extension Settings
 
-You can configure the extension settings in your `settings.json` file:
+In `settings.json`, put the formatting options under `bibtex-tidy.options`. Set the default formatter under `[bibtex]` to apply it to BibTeX files.
 
 ```json
 {
-  "bibtex-tidy.sort": true,
-  "bibtex-tidy.removeDuplicateFields": true,
-  "bibtex-tidy.sortFields": true
+  "[bibtex]": {
+    "editor.defaultFormatter": "Xrimson.bibtex-tidy"
+  },
+  "bibtex-tidy.options": {
+    "sort": true,
+    "removeDuplicateFields": true,
+    "sortFields": true
+  }
 }
 ```
+
+Open a `.bib` file and run **Format Document** from the Command Palette to apply these settings.
 
 ---
 
